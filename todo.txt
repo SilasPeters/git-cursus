@@ -1,0 +1,8 @@
+- creëer commit verstopt op andere branch
+- interactive rebasen
+- merge conflict manually oplssen
+- merge vs rebase
+- squashen  en cherry-picken
+
+
+- basics: git add commit fetch pull push stash switch restore
