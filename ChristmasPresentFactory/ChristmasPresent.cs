@@ -13,4 +13,4 @@ public readonly struct ChristmasPresent
 }
 
 // Like this
-public readonly record struct DecorationPattern(ConsoleColor Front, ConsoleColor Back, char Letter);
+public readonly record struct DecorationPattern(ConsoleColor Front, ConsoleColor Back);
