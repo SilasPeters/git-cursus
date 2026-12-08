@@ -1,0 +1,15 @@
+- basics: git add commit fetch pull push stash switch restore
+
+
+1) swithc to new branch, draw rhyme above present
+2) merge existing PR to mian for multiple present support through both merge and rebase -> see difference
+3) merge rhyme feature
+4) cherry-pick commit on ancient branch: changing used colors
+5) update pattern letters branch with rebase, and merge to main -> expect normal conflict
+6) update ribbon support with rebase -> expect non-trivial conflict (and explain rebasing better)
+
+
+
+--patch
+git-lfs
+
