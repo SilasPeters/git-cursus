@@ -1,7 +1,7 @@
 ﻿ChristmasPresentDisplay display = new();
 
 // Decoration patterns
-DecorationPattern plainRed = new(Front: ConsoleColor.Red, Back: ConsoleColor.Black, '/');
+DecorationPattern plainRed = new(Front: ConsoleColor.Red, Back: ConsoleColor.Green, '/');
 DecorationPattern simplyYellow = new(Front: ConsoleColor.Yellow, Back: ConsoleColor.Red, '/');
 
 // Presents
