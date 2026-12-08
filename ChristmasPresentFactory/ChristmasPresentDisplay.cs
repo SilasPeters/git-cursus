@@ -13,7 +13,7 @@ public class ChristmasPresentDisplay
 			{
 				Console.ForegroundColor = present.WrappingDecorationPattern.Front;
 				Console.BackgroundColor = present.WrappingDecorationPattern.Back;
-				Console.Write('O');
+				Console.Write(present.WrappingDecorationPattern.Pattern);
 			}
 			Console.WriteLine();
 		}
